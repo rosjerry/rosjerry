@@ -70,8 +70,8 @@ Built an ERP-Lite inventory, commerce, and logistics tracking dashboard that hel
 Developed a high-performance, user-adaptive SaaS dashboard for an international logistics startup during its most critical growth phase. By engineering a versatile interface that simplified complex global data, I provided the operational clarity needed to manage logistics across multiple continents. This platform served as the central hub for the company’s expansion, turning fragmented global shipping data into a streamlined, actionable management tool.
 
 <p align="center">
-  <img src="https://www.upwork.com/att/download/portfolio/persons/uid/1209545897349390336/profile/projects/files/2117e8cf-d7cf-4a94-b568-bfc51c259903" width="49%" style="vertical-align: middle;" alt="OMOFOX Dashboard 1" />
-  <img src="https://camo.githubusercontent.com/5139e34727057841d5e9a64ba6cb94b0d544b3b669175f6ffec473427c33c69e/68747470733a2f2f692e706f7374696d672e63632f766d66423866377a2f53637265656e73686f742d323032362d30332d31362d3031353535342e706e67" width="49%" style="vertical-align: middle;" alt="OMOFOX Dashboard 2" />
+  <img src="docs/screenshots/omofox_transportation_dashboard/orders.png" width="49%" style="vertical-align: middle;" alt="OMOFOX orders list" />
+  <img src="docs/screenshots/omofox_transportation_dashboard/order.png" width="49%" style="vertical-align: middle;" alt="OMOFOX order detail" />
 </p>
 
 
@@ -89,8 +89,8 @@ Developed a high-performance, user-adaptive SaaS dashboard for an international 
 Developed a high-impact presentational platform for an automotive parts retailer that delivered immediate commercial results. By stripping away complexity and focusing on a distraction-free user journey, the site achieved an instant increase in engagement. The client reported a significant influx of unique visitors and new business leads within days of launch, successfully modernizing their sales funnel.
 
 <p align="center">
-  <img src="https://www.upwork.com/att/download/portfolio/persons/uid/1209545897349390336/profile/projects/files/f5691f92-df6a-4d64-aef7-aeadcd655577" width="49%" style="vertical-align: middle;" alt="Autostrada Preview 1" />
-  <img src="https://www.upwork.com/att/download/portfolio/persons/uid/1209545897349390336/profile/projects/files/b6950431-80e5-44d2-81ba-f32eb7a78685" width="49%" style="vertical-align: middle;" alt="Autostrada Preview 2" />
+  <img src="docs/screenshots/autostrada_ge/home.png" width="49%" style="vertical-align: middle;" alt="Autostrada home page" />
+  <img src="docs/screenshots/autostrada_ge/product.png" width="49%" style="vertical-align: middle;" alt="Autostrada product page" />
 </p>
 
 </details>
