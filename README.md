@@ -106,7 +106,7 @@ Developed a high-impact presentational platform for an automotive parts retailer
 Developed the primary digital infrastructure for a landmark tech event, focusing on delivering a world-class experience to Georgia's tech community. This project was instrumental in my development, not just as a technical exercise, but as a lesson in managing high-stakes digital products. The success of the platform opened doors to a network of industry leaders and established a foundation for my future growth, proving that a well-executed digital solution can be a powerful engine for both a business and a career.
 
 <p align="center">
-  <img src="https://www.upwork.com/att/download/portfolio/persons/uid/1209545897349390336/profile/projects/files/f3946f67-ca45-4856-b629-bfa6854f0b2f" width="49%" style="vertical-align: middle;" alt="Startupgrind Preview" />
+  <img src="docs/screenshots/startupgrind_ge/banner.png" width="49%" style="vertical-align: middle;" alt="Startupgrind banner" />
   <a href="https://youtu.be/23RJupfb5NI" target="_blank">
     <img src="https://img.youtube.com/vi/23RJupfb5NI/0.jpg" width="49%" style="vertical-align: middle;" alt="Startupgrind Video Thumbnail" />
   </a>
@@ -125,8 +125,8 @@ Developed the primary digital infrastructure for a landmark tech event, focusing
 Developed a high-impact digital gateway designed to unify a complex business model. By creating a seamless interface for both the company’s service-based operations and its SaaS product, I directly accelerated lead generation for the sales and dispatch teams. The platform acted as a central conversion hub, successfully translating web traffic into measurable engagement for the company’s dual revenue streams.
 
 <p align="center">
-  <img src="https://www.upwork.com/att/download/portfolio/persons/uid/1209545897349390336/profile/projects/files/fb93e2a4-27c6-413c-af59-26e49dd08753" width="49%" style="vertical-align: middle;" alt="OMOFOX.COM Preview 1" />
-  <img src="https://www.upwork.com/att/download/portfolio/persons/uid/1209545897349390336/profile/projects/files/b19cb8a6-8555-49f7-a593-850baf41cfa5" width="49%" style="vertical-align: middle;" alt="OMOFOX.COM Preview 2" />
+  <img src="docs/screenshots/omofox_com/home.png" width="49%" style="vertical-align: middle;" alt="OMOFOX.COM home page" />
+  <img src="docs/screenshots/omofox_com/cta.png" width="49%" style="vertical-align: middle;" alt="OMOFOX.COM call to action" />
 </p>
 
 </details>
